@@ -1,6 +1,6 @@
 # GachaEngine
 
-Configurable banner, pity, and drop-rate framework for Unity 6. It separates pure C# probability math from Unity UI and persistence layers so teams can define custom rarity tiers, tune soft and hard pity curves, validate drop distributions with seeded Monte Carlo audits, and wire reveal cutscenes to uGUI Canvas or 3D scenes.
+Configurable banner, pity, and drop-rate framework for Unity. It separates pure C# probability math from Unity UI and persistence layers so teams can define custom rarity tiers, tune soft and hard pity curves, validate drop distributions with seeded Monte Carlo audits, and wire reveal cutscenes to uGUI Canvas or 3D scenes.
 
 ## Features
 
