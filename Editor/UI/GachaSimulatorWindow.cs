@@ -39,7 +39,7 @@ namespace Haru.DropRates.Editor.UI
         /// <summary>
         /// Opens or focuses the Haru.DropRates Banner Simulator Editor window from the Unity menu bar.
         /// </summary>
-        [MenuItem("Tools/Haru/Gameplay/DropRates/Banner Simulator", false, 134)]
+        [MenuItem("Tools/DropRates/Banner Simulator", false, 134)]
         public static void ShowWindow()
         {
             var window = GetWindow<GachaSimulatorWindow>("GachaEngine");

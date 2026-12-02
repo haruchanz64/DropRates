@@ -8,7 +8,7 @@ namespace Haru.DropRates.Data
     /// Configurable gacha banner asset supporting custom rarity tier labels (5★ / S-Rank / SSR, 4★ / A-Rank / SR),
     /// editable soft/hard pity pull thresholds, 50/50 or custom featured rate-up guarantees, Fate Path, and Step-Up ladders.
     /// </summary>
-    [CreateAssetMenu(fileName = "GachaBanner", menuName = "Haru/DropRates/Banner Asset", order = 100)]
+    [CreateAssetMenu(fileName = "GachaBanner", menuName = "DropRates/Banner Asset", order = 100)]
     public class GachaBannerAsset : ScriptableObject
     {
         [Header("Identity & Pity Sharing")]

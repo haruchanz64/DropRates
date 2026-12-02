@@ -14,7 +14,7 @@ Configurable banner, pity, and drop-rate framework for Unity. It separates pure 
 - **Pull history with 1-hour refresh window (`GachaHistoryLog`):** Queues newly rolled records as pending until the configured refresh interval (`3600s` by default) elapses (`TryRefresh`) or `ForceRefresh` runs. Exports `JsonUtility`-compatible JSON and CSV containing banner name, item name, rarity label, pity count, trigger tag, and UTC plus local timestamps.
 - **Canvas and 3D scene presentation hooks (`GachaController`, `GachaRevealPresenter`):** Assign banner artwork, logo, BGM, pull SFX, cutscene prefabs, per-tier VFX/SFX/animations, and per-item splash art, 3D preview prefabs, and voice lines on `GachaBannerAsset`. Wire uGUI buttons and custom cutscenes through `GachaController` UnityEvents, `GachaRevealPresenter`, or custom `IGachaRevealSequence` implementations with built-in skip support.
 - **Duplicate resolution and overflow currency (`DefaultDuplicateResolver`):** Tracks owned copy counts per item ID and credits standard duplicate shards or max-rank overflow tokens to the configured wallet automatically.
-- **UI Toolkit Banner Simulator and custom Inspector:** Includes `GachaBannerInspector` (with one-click **Limited 50/50**, **Fate Path**, and **Step-Up** presets) and `GachaSimulatorWindow` (`Tools > Haru > Gameplay > DropRates > Banner Simulator`) with four tabs: **Banner & Pulls**, **Banner Details**, **Pull History (1h Refresh)**, and **Monte Carlo Audit**.
+- **UI Toolkit Banner Simulator and custom Inspector:** Includes `GachaBannerInspector` (with one-click **Limited 50/50**, **Fate Path**, and **Step-Up** presets) and `GachaSimulatorWindow` (`Tools > DropRates > Banner Simulator`) with four tabs: **Banner & Pulls**, **Banner Details**, **Pull History (1h Refresh)**, and **Monte Carlo Audit**.
 
 ## Requirements
 
@@ -49,7 +49,7 @@ Add the package path to `Packages/manifest.json`:
 
 1. Create a banner asset via **Assets > Create > DropRates > Banner Asset**.
 2. In the Inspector, click **Limited 50/50**, **Fate Path**, or **Step-Up** to populate a starting template, then adjust tier labels, soft/hard pity thresholds, featured odds, currency costs, and the item pool.
-3. Click **Open in Banner Simulator** in the Inspector (or open **Tools > Haru > Gameplay > DropRates > Banner Simulator**) to run x1/x10 test pulls, inspect the Banner Details sheet, test the 1-hour Pull History refresh and JSON/CSV export, and run Monte Carlo audits.
+3. Click **Open in Banner Simulator** in the Inspector (or open **Tools > DropRates > Banner Simulator**) to run x1/x10 test pulls, inspect the Banner Details sheet, test the 1-hour Pull History refresh and JSON/CSV export, and run Monte Carlo audits.
 4. For scene integration, add `GachaController` and `GachaRevealPresenter` to a GameObject, assign your banner list to `GachaController`, and assign `GachaRevealPresenter` to `revealSequenceBehaviour`.
 5. Bind uGUI `Button.onClick()` directly to `GachaController.PullSingleActiveBanner`, `PullTenActiveBanner`, `SelectBanner(int)`, and `SkipReveal`, and connect `onPullStarted`, `onHighestRarityDetermined`, `onPullRevealed`, `onBatchFinished`, and `onPullFailed` to your UI or Timeline hooks.
 
