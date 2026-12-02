@@ -1,12 +1,12 @@
 using System;
 using System.Collections;
 using System.Collections.Generic;
-using GachaEngine.Data;
-using GachaEngine.Presentation;
+using Haru.DropRates.Data;
+using Haru.DropRates.Presentation;
 using UnityEngine;
 using UnityEngine.Events;
 
-namespace GachaEngine.Engine
+namespace Haru.DropRates.Engine
 {
     /// <summary>Inspector-bindable <see cref="UnityEvent{T0}"/> carrying a <see cref="GachaBannerAsset"/>.</summary>
     [Serializable] public sealed class GachaBannerUnityEvent : UnityEvent<GachaBannerAsset> { }

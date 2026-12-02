@@ -1,11 +1,11 @@
 using System;
 using System.Collections;
 using System.Collections.Generic;
-using GachaEngine.Data;
+using Haru.DropRates.Data;
 using UnityEngine;
 using UnityEngine.Events;
 
-namespace GachaEngine.Presentation
+namespace Haru.DropRates.Presentation
 {
     /// <summary>
     /// Inspector-bindable <see cref="UnityEvent{T0, T1}"/> fired when a pull batch intro begins with the banner and highest rolled rarity.

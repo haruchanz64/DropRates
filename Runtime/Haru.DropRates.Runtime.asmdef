@@ -1,6 +1,6 @@
 {
-  "name": "GachaEngine.Runtime",
-  "rootNamespace": "GachaEngine",
+  "name": "Haru.DropRates.Runtime",
+  "rootNamespace": "Haru.DropRates",
   "references": [],
   "includePlatforms": [],
   "excludePlatforms": [],

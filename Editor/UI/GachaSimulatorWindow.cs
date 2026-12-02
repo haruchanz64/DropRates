@@ -1,14 +1,14 @@
 using System;
 using System.Collections.Generic;
 using System.IO;
-using GachaEngine.Data;
-using GachaEngine.Engine;
+using Haru.DropRates.Data;
+using Haru.DropRates.Engine;
 using UnityEditor;
 using UnityEditor.UIElements;
 using UnityEngine;
 using UnityEngine.UIElements;
 
-namespace GachaEngine.Editor.UI
+namespace Haru.DropRates.Editor.UI
 {
     /// <summary>
     /// UI Toolkit Banner Simulator with four tabs:
@@ -37,9 +37,9 @@ namespace GachaEngine.Editor.UI
         private Label _statusLabel;
 
         /// <summary>
-        /// Opens or focuses the GachaEngine Banner Simulator Editor window from the Unity menu bar.
+        /// Opens or focuses the Haru.DropRates Banner Simulator Editor window from the Unity menu bar.
         /// </summary>
-        [MenuItem("Tools/HaruChanZ64/Gameplay/GachaEngine/Banner Simulator", false, 134)]
+        [MenuItem("Tools/Haru/Gameplay/DropRates/Banner Simulator", false, 134)]
         public static void ShowWindow()
         {
             var window = GetWindow<GachaSimulatorWindow>("GachaEngine");
@@ -123,7 +123,7 @@ namespace GachaEngine.Editor.UI
 
             var header = new VisualElement();
             header.AddToClassList("ge-header");
-            var title = new Label("GachaEngine — Banner Simulator, Details & Pull History");
+            var title = new Label("Haru.DropRates — Banner Simulator, Details & Pull History");
             title.AddToClassList("ge-title");
             header.Add(title);
             header.Add(new Button(ResetSimulatorState) { text = "Reset Pity & History" });
@@ -827,7 +827,7 @@ namespace GachaEngine.Editor.UI
         /// </summary>
         internal static void AttachStyles(VisualElement target)
         {
-            const string pkgPath = "Packages/com.haruchanz64.gacha-engine/Editor/UI/GachaSimulatorStyles.uss";
+            const string pkgPath = "Packages/com.haruchanz64.droprates/Editor/UI/GachaSimulatorStyles.uss";
             var sheet = AssetDatabase.LoadAssetAtPath<StyleSheet>(pkgPath);
             if (sheet == null)
             {

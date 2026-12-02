@@ -1,8 +1,8 @@
 {
-  "name": "com.haruchanz64.gacha-engine",
+  "name": "com.haruchanz64.droprates",
   "version": "1.0.1",
-  "displayName": "GachaEngine",
-  "description": "Modular Unity gacha and banner framework supporting Standard, Limited 50/50, Fate Path, and Step-Up banners, customizable rarity labels and pity rules, 1-hour refreshed JSON pull history, and a UI Toolkit simulator with Banner Details and History views.",
+  "displayName": "Haru DropRates",
+  "description": "Unity banner and drop-rate library supporting Standard, Limited 50/50, Fate Path, and Step-Up rules, soft/hard pity curves, JSON pull history, and a UI Toolkit simulator.",
   "unity": "6000.0",
   "license": "MIT",
   "keywords": [
@@ -21,13 +21,13 @@
   },
   "samples": [
     {
-      "displayName": "Custom Pool Modifier Sample",
-      "description": "Example IGachaPoolModifier demonstrating custom rate hooks on GachaRoller.",
+      "displayName": "Haru DropRates",
+      "description": "Unity banner and drop-rate library supporting Standard, Limited 50/50, Fate Path, and Step-Up rules, soft/hard pity curves, JSON pull history, and a UI Toolkit simulator.",
       "path": "Samples~/CustomRules"
     },
     {
-      "displayName": "Canvas & Scene Wiring Sample",
-      "description": "Example IGachaRevealSequence showing how to wire GachaController to Canvas buttons, VFX, and audio.",
+      "displayName": "Haru DropRates",
+      "description": "Unity banner and drop-rate library supporting Standard, Limited 50/50, Fate Path, and Step-Up rules, soft/hard pity curves, JSON pull history, and a UI Toolkit simulator.",
       "path": "Samples~/CanvasAndSceneWiring"
     }
   ]

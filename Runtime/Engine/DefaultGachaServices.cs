@@ -1,10 +1,10 @@
 using System;
 using System.Collections.Generic;
-using GachaEngine.Core;
-using GachaEngine.Data;
+using Haru.DropRates.Core;
+using Haru.DropRates.Data;
 using UnityEngine;
 
-namespace GachaEngine.Engine
+namespace Haru.DropRates.Engine
 {
     /// <summary>
     /// Default <see cref="IGachaRng"/> backed by <see cref="System.Random"/> with optional deterministic seeding.

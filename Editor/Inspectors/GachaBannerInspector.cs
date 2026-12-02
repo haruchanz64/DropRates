@@ -1,11 +1,11 @@
-using GachaEngine.Data;
-using GachaEngine.Editor.UI;
+using Haru.DropRates.Data;
+using Haru.DropRates.Editor.UI;
 using UnityEditor;
 using UnityEditor.UIElements;
 using UnityEngine;
 using UnityEngine.UIElements;
 
-namespace GachaEngine.Editor.Inspectors
+namespace Haru.DropRates.Editor.Inspectors
 {
     /// <summary>
     /// UI Toolkit custom Inspector for <see cref="GachaBannerAsset"/> adding one-click preset buttons and a launcher for <see cref="GachaSimulatorWindow"/>.
@@ -27,7 +27,7 @@ namespace GachaEngine.Editor.Inspectors
             card.AddToClassList("ge-card");
             card.style.marginTop = 8f;
 
-            var title = new Label("GachaEngine Presets & Simulator");
+            var title = new Label("Haru.DropRates Presets & Simulator");
             title.AddToClassList("ge-section-title");
             card.Add(title);
 

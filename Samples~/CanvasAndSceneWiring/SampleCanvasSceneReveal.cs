@@ -1,11 +1,11 @@
 using System;
 using System.Collections;
-using GachaEngine.Data;
-using GachaEngine.Engine;
-using GachaEngine.Presentation;
+using Haru.DropRates.Data;
+using Haru.DropRates.Engine;
+using Haru.DropRates.Presentation;
 using UnityEngine;
 
-namespace GachaEngine.Samples
+namespace Haru.DropRates.Samples
 {
     /// <summary>
     /// Example showing how to pair GachaController with a custom IGachaRevealSequence for

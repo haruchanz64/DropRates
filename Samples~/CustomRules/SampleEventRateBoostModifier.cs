@@ -1,8 +1,8 @@
 using System;
-using GachaEngine.Core;
-using GachaEngine.Data;
+using Haru.DropRates.Core;
+using Haru.DropRates.Data;
 
-namespace GachaEngine.Samples
+namespace Haru.DropRates.Samples
 {
     /// <summary>
     /// Example IGachaPoolModifier that doubles the top-tier base rate during the first N pulls on a banner

@@ -1,11 +1,11 @@
 {
-  "name": "GachaEngine.Editor.Tests",
-  "rootNamespace": "GachaEngine.Tests",
+  "name": "Haru.DropRates.Editor.Tests",
+  "rootNamespace": "Haru.DropRates.Tests",
   "references": [
     "UnityEngine.TestRunner",
     "UnityEditor.TestRunner",
-    "GachaEngine.Runtime",
-    "GachaEngine.Editor"
+    "Haru.DropRates.Runtime",
+    "Haru.DropRates.Editor"
   ],
   "includePlatforms": [
     "Editor"

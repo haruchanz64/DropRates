@@ -1,8 +1,8 @@
 {
-  "name": "GachaEngine.Editor",
-  "rootNamespace": "GachaEngine.Editor",
+  "name": "Haru.DropRates.Editor",
+  "rootNamespace": "Haru.DropRates.Editor",
   "references": [
-    "GachaEngine.Runtime"
+    "Haru.DropRates.Runtime"
   ],
   "includePlatforms": [
     "Editor"

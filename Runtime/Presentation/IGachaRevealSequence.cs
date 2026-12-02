@@ -1,8 +1,8 @@
 using System;
 using System.Collections;
-using GachaEngine.Data;
+using Haru.DropRates.Data;
 
-namespace GachaEngine.Presentation
+namespace Haru.DropRates.Presentation
 {
     /// <summary>
     /// Optional presentation hook for custom pull cutscenes, 2D Canvas animations, 3D Scene Timelines,
