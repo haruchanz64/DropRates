@@ -1,6 +1,6 @@
 {
-  "name": "Haru.DropRates.Runtime",
-  "rootNamespace": "Haru.DropRates",
+  "name": "DropRates.Runtime",
+  "rootNamespace": "DropRates",
   "references": [],
   "includePlatforms": [],
   "excludePlatforms": [],

@@ -1,6 +1,6 @@
-using Haru.DropRates.Data;
+using DropRates.Data;
 
-namespace Haru.DropRates.Core
+namespace DropRates.Core
 {
     /// <summary>
     /// Random number generator abstraction used by <see cref="Engine.GachaRoller"/> for rarity rolls and weighted item selection.

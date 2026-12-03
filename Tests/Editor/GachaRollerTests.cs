@@ -1,12 +1,12 @@
 using System;
 using System.Collections.Generic;
-using Haru.DropRates.Core;
-using Haru.DropRates.Data;
-using Haru.DropRates.Engine;
+using DropRates.Core;
+using DropRates.Data;
+using DropRates.Engine;
 using NUnit.Framework;
 using UnityEngine;
 
-namespace Haru.DropRates.Tests
+namespace DropRates.Tests
 {
     public sealed class GachaRollerTests
     {

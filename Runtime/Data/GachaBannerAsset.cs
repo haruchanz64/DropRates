@@ -2,7 +2,7 @@ using System;
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace Haru.DropRates.Data
+namespace DropRates.Data
 {
     /// <summary>
     /// Configurable gacha banner asset supporting custom rarity tier labels (5★ / S-Rank / SSR, 4★ / A-Rank / SR),

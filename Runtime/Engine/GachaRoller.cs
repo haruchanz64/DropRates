@@ -1,11 +1,11 @@
 using System;
 using System.Collections.Generic;
 using System.Globalization;
-using Haru.DropRates.Core;
-using Haru.DropRates.Data;
+using DropRates.Core;
+using DropRates.Data;
 using UnityEngine;
 
-namespace Haru.DropRates.Engine
+namespace DropRates.Engine
 {
     /// <summary>
     /// Deterministic pure C# gacha roller supporting customizable multi-tier soft/hard pity,

@@ -1,11 +1,11 @@
 {
-  "name": "Haru.DropRates.Editor.Tests",
-  "rootNamespace": "Haru.DropRates.Tests",
+  "name": "DropRates.Editor.Tests",
+  "rootNamespace": "DropRates.Tests",
   "references": [
     "UnityEngine.TestRunner",
     "UnityEditor.TestRunner",
-    "Haru.DropRates.Runtime",
-    "Haru.DropRates.Editor"
+    "DropRates.Runtime",
+    "DropRates.Editor"
   ],
   "includePlatforms": [
     "Editor"

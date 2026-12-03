@@ -2,10 +2,10 @@ using System;
 using System.Collections.Generic;
 using System.Globalization;
 using System.Text;
-using Haru.DropRates.Data;
+using DropRates.Data;
 using UnityEngine;
 
-namespace Haru.DropRates.Engine
+namespace DropRates.Engine
 {
     /// <summary>
     /// Serializable pull history row capturing banner identity, item identity, rarity label, pity count, trigger tag, and UTC/local timestamps.

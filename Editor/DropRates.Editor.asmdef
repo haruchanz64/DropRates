@@ -1,8 +1,8 @@
 {
-  "name": "Haru.DropRates.Editor",
-  "rootNamespace": "Haru.DropRates.Editor",
+  "name": "DropRates.Editor",
+  "rootNamespace": "DropRates.Editor",
   "references": [
-    "Haru.DropRates.Runtime"
+    "DropRates.Runtime"
   ],
   "includePlatforms": [
     "Editor"

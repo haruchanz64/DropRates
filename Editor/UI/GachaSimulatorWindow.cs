@@ -1,14 +1,14 @@
 using System;
 using System.Collections.Generic;
 using System.IO;
-using Haru.DropRates.Data;
-using Haru.DropRates.Engine;
+using DropRates.Data;
+using DropRates.Engine;
 using UnityEditor;
 using UnityEditor.UIElements;
 using UnityEngine;
 using UnityEngine.UIElements;
 
-namespace Haru.DropRates.Editor.UI
+namespace DropRates.Editor.UI
 {
     /// <summary>
     /// UI Toolkit Banner Simulator with four tabs:
@@ -37,7 +37,7 @@ namespace Haru.DropRates.Editor.UI
         private Label _statusLabel;
 
         /// <summary>
-        /// Opens or focuses the Haru.DropRates Banner Simulator Editor window from the Unity menu bar.
+        /// Opens or focuses the DropRates Banner Simulator Editor window from the Unity menu bar.
         /// </summary>
         [MenuItem("Tools/DropRates/Banner Simulator", false, 134)]
         public static void ShowWindow()
@@ -123,7 +123,7 @@ namespace Haru.DropRates.Editor.UI
 
             var header = new VisualElement();
             header.AddToClassList("ge-header");
-            var title = new Label("Haru.DropRates — Banner Simulator, Details & Pull History");
+            var title = new Label("DropRates — Banner Simulator, Details & Pull History");
             title.AddToClassList("ge-title");
             header.Add(title);
             header.Add(new Button(ResetSimulatorState) { text = "Reset Pity & History" });

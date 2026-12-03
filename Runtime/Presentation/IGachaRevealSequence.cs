@@ -1,8 +1,8 @@
 using System;
 using System.Collections;
-using Haru.DropRates.Data;
+using DropRates.Data;
 
-namespace Haru.DropRates.Presentation
+namespace DropRates.Presentation
 {
     /// <summary>
     /// Optional presentation hook for custom pull cutscenes, 2D Canvas animations, 3D Scene Timelines,

@@ -1,4 +1,4 @@
-# Haru.DropRates
+# DropRates
 
 Configurable banner, pity, and drop-rate framework for Unity. It separates pure C# probability math from Unity UI and persistence layers so teams can define custom rarity tiers, tune soft and hard pity curves, validate drop distributions with seeded Monte Carlo audits, and wire reveal cutscenes to uGUI Canvas or 3D scenes.
 
@@ -30,7 +30,7 @@ Configurable banner, pity, and drop-rate framework for Unity. It separates pure 
 3. Enter:
 
 ```text
-https://github.com/haruchanz64/Haru.DropRates.git
+https://github.com/haruchanz64/DropRates.git
 ```
 
 ### Local package
@@ -40,7 +40,7 @@ Add the package path to `Packages/manifest.json`:
 ```json
 {
   "dependencies": {
-    "com.haruchanz64.droprates": "file:../Plugins/Haru.DropRates"
+    "com.haruchanz64.droprates": "file:../Plugins/DropRates"
   }
 }
 ```
@@ -108,8 +108,8 @@ Calling `GachaHistoryLog.ExportToJson()` produces a `JsonUtility`-compatible `Ga
 
 ```csharp
 using System;
-using Haru.DropRates.Data;
-using Haru.DropRates.Engine;
+using DropRates.Data;
+using DropRates.Engine;
 using UnityEngine;
 
 public sealed class BannerDemo : MonoBehaviour
@@ -157,8 +157,8 @@ Implement `IGachaPoolModifier` and attach it with `roller.AddModifier(...)` to a
 
 ```csharp
 using System;
-using Haru.DropRates.Core;
-using Haru.DropRates.Data;
+using DropRates.Core;
+using DropRates.Data;
 
 public sealed class WeekendLegendaryBoost : IGachaPoolModifier
 {
@@ -182,8 +182,8 @@ public sealed class WeekendLegendaryBoost : IGachaPoolModifier
 Use `InMemoryPityStore.ExportJson` / `ImportJson` to persist pity across sessions, and call `GachaRoller.RunBulkSimulation` to validate tuning changes:
 
 ```csharp
-using Haru.DropRates.Data;
-using Haru.DropRates.Engine;
+using DropRates.Data;
+using DropRates.Engine;
 using UnityEngine;
 
 public static class BannerAuditUtility
@@ -214,8 +214,8 @@ Implement `IGachaRevealSequence` on a `MonoBehaviour` and assign it to `GachaCon
 ```csharp
 using System;
 using System.Collections;
-using Haru.DropRates.Data;
-using Haru.DropRates.Presentation;
+using DropRates.Data;
+using DropRates.Presentation;
 using UnityEngine;
 
 public sealed class MinimalRevealSequence : MonoBehaviour, IGachaRevealSequence
@@ -259,16 +259,16 @@ public sealed class MinimalRevealSequence : MonoBehaviour, IGachaRevealSequence
 
 | Type | Namespace | Purpose | Built-in implementation |
 | :--- | :--- | :--- | :--- |
-| `IGachaRng` | `Haru.DropRates.Core` | Random number source for tier rolls and weighted item picks | `SeededGachaRng` |
-| `IPityStore` | `Haru.DropRates.Core` | Reads and saves `GachaPityState` keyed by `pityGroupId` | `InMemoryPityStore` (with JSON export/import) |
-| `IDuplicateResolver` | `Haru.DropRates.Core` | Maps repeat item pulls to duplicate shards or max-rank overflow currency | `DefaultDuplicateResolver` |
-| `IGachaCurrencyWallet` | `Haru.DropRates.Core` | Validates and deducts banner currency and credits duplicate payouts | `InMemoryCurrencyWallet` |
-| `IGachaPoolModifier` | `Haru.DropRates.Core` | Adjusts effective tier drop probabilities during rarity resolution | See `Samples~/CustomRules` |
-| `IGachaRevealSequence` | `Haru.DropRates.Presentation` | Coroutine hook for skippable batch intro cutscenes, VFX, audio, and item reveals | `GachaRevealPresenter` |
-| `GachaBannerAsset` | `Haru.DropRates.Data` | ScriptableObject defining banner metadata, media slots, tiers, Fate Path, Step-Up, and item pool | `ApplyLimitedCharacterPreset`, `ApplyFatePathWeaponPreset`, `ApplyStepUpPreset` |
-| `GachaRoller` | `Haru.DropRates.Engine` | Pure C# rolling engine and static Monte Carlo simulator (`RunBulkSimulation`) | `GachaRoller` |
-| `GachaHistoryLog` | `Haru.DropRates.Engine` | Pull history store with configurable refresh window and JSON/CSV export | `GachaHistoryLog` |
-| `GachaController` | `Haru.DropRates.Engine` | Drop-in `MonoBehaviour` hosting `GachaRoller`, banner switching, `UnityEvent` hooks, and reveal playback | `GachaController` |
+| `IGachaRng` | `DropRates.Core` | Random number source for tier rolls and weighted item picks | `SeededGachaRng` |
+| `IPityStore` | `DropRates.Core` | Reads and saves `GachaPityState` keyed by `pityGroupId` | `InMemoryPityStore` (with JSON export/import) |
+| `IDuplicateResolver` | `DropRates.Core` | Maps repeat item pulls to duplicate shards or max-rank overflow currency | `DefaultDuplicateResolver` |
+| `IGachaCurrencyWallet` | `DropRates.Core` | Validates and deducts banner currency and credits duplicate payouts | `InMemoryCurrencyWallet` |
+| `IGachaPoolModifier` | `DropRates.Core` | Adjusts effective tier drop probabilities during rarity resolution | See `Samples~/CustomRules` |
+| `IGachaRevealSequence` | `DropRates.Presentation` | Coroutine hook for skippable batch intro cutscenes, VFX, audio, and item reveals | `GachaRevealPresenter` |
+| `GachaBannerAsset` | `DropRates.Data` | ScriptableObject defining banner metadata, media slots, tiers, Fate Path, Step-Up, and item pool | `ApplyLimitedCharacterPreset`, `ApplyFatePathWeaponPreset`, `ApplyStepUpPreset` |
+| `GachaRoller` | `DropRates.Engine` | Pure C# rolling engine and static Monte Carlo simulator (`RunBulkSimulation`) | `GachaRoller` |
+| `GachaHistoryLog` | `DropRates.Engine` | Pull history store with configurable refresh window and JSON/CSV export | `GachaHistoryLog` |
+| `GachaController` | `DropRates.Engine` | Drop-in `MonoBehaviour` hosting `GachaRoller`, banner switching, `UnityEvent` hooks, and reveal playback | `GachaController` |
 
 ## Included samples
 

@@ -2,7 +2,7 @@ using System;
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace Haru.DropRates.Data
+namespace DropRates.Data
 {
     /// <summary>
     /// Built-in rarity ordering evaluated from highest (<see cref="Legendary"/>) to lowest (<see cref="Common"/>).
